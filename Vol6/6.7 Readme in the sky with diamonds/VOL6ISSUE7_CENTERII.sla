@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCRIBUSUTF8NEW Version="1.6.6">
+    <DOCUMENT ANZPAGES="2" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="13.0032" BORDERRIGHT="13.0032" BORDERTOP="13.0032" BORDERBOTTOM="13.0032" PRESET="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" ORIENTATION="0" PAGESIZE="Letter" FIRSTNUM="1" BOOK="0" AUTOSPALTEN="1" ABSTSPALTEN="11" UNITS="2" DFONT="Arial Regular" DSIZE="12" DCOL="1" DGAP="0" TabFill="" TabWidth="36" TextDistLeft="0" TextDistRight="0" TextDistBottom="0" TextDistTop="0" FirstLineOffset="1" AUTHOR="" COMMENTS="" KEYWORDS="" PUBLISHER="" DOCDATE="" DOCTYPE="" DOCFORMAT="" DOCIDENT="" DOCSOURCE="" DOCLANGINFO="" DOCRELATION="" DOCCOVER="" DOCRIGHTS="" DOCCONTRIB="" TITLE="" SUBJECT="" VHOCH="33" VHOCHSC="66" VTIEF="33" VTIEFSC="66" VKAPIT="75" BASEGRID="14.4" BASEO="0" AUTOL="100" UnderlinePos="-1" UnderlineWidth="-1" StrikeThruPos="-1" StrikeThruWidth="-1" GROUPC="1" HCMS="0" DPSo="0" DPSFo="0" DPuse="0" DPgam="0" DPbla="1" DPPr="ISO Coated v2 300% (basICColor)" DPIn="sRGB display profile (ICC v2.2)" DPInCMYK="ISO Coated v2 300% (basICColor)" DPIn2="sRGB display profile (ICC v2.2)" DPIn3="ISO Coated v2 300% (basICColor)" DISc="1" DIIm="0" ALAYER="0" LANGUAGE="en_US" AUTOMATIC="1" AUTOCHECK="0" GUIDELOCK="0" SnapToGuides="0" SnapToGrid="0" SnapToElement="0" MINGRID="20.0016" MAJGRID="100.0008" SHOWGRID="0" SHOWGUIDES="1" showcolborders="1" SHOWFRAME="1" SHOWControl="0" SHOWLAYERM="0" SHOWMARGIN="1" SHOWBASE="0" SHOWPICT="1" SHOWLINK="0" rulerMode="1" showrulers="1" showBleed="1" rulerXoffset="0" rulerYoffset="0" GuideRad="10" GRAB="4" POLYC="4" POLYF="0.502045814642449" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" arcStartAngle="30" arcSweepAngle="300" spiralStartAngle="0" spiralEndAngle="1080" spiralFactor="1.2" AutoSave="1" AutoSaveTime="600000" AutoSaveCount="1" AutoSaveKeep="0" AUtoSaveInDocDir="1" AutoSaveDir="" ScratchBottom="20.0016" ScratchLeft="100.0008" ScratchRight="100.0008" ScratchTop="20.0016" GapHorizontal="0" GapVertical="40.0032" StartArrow="0" EndArrow="0" PEN="Black" BRUSH="None" PENLINE="Black" PENTEXT="Black" StrokeText="Black" TextBackGround="None" TextLineColor="None" TextBackGroundShade="100" TextLineShade="100" TextPenShade="100" TextStrokeShade="100" STIL="1" STILLINE="1" WIDTH="1" WIDTHLINE="1" PENSHADE="100" LINESHADE="100" BRUSHSHADE="100" CPICT="None" PICTSHADE="100" CSPICT="None" PICTSSHADE="100" PICTSCX="1" PICTSCY="1" PSCALE="1" PASPECT="1" EmbeddedPath="0" HalfRes="1" dispX="10.0008" dispY="10.0008" constrain="15" MINORC="#00ff00" MAJORC="#00ff00" GuideC="#000080" BaseC="#c0c0c0" renderStack="2 0 4 1 3" GridType="0" PAGEC="#ffffff" MARGC="#0000ff" RANDF="0" currentProfile="PDF 1.4" calligraphicPenFillColor="Black" calligraphicPenLineColor="Black" calligraphicPenFillColorShade="100" calligraphicPenLineColorShade="100" calligraphicPenLineWidth="1" calligraphicPenAngle="0" calligraphicPenWidth="10" calligraphicPenStyle="1">
+        <CheckProfile Name="PDF 1.3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.5" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.6" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-1a" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="1" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PostScript" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <COLOR NAME="Black" SPACE="CMYK" C="0" M="0" Y="0" K="100"/>
+        <COLOR NAME="Blue" SPACE="RGB" R="0" G="0" B="255"/>
+        <COLOR NAME="Cool Black" SPACE="CMYK" C="60" M="0" Y="0" K="100"/>
+        <COLOR NAME="Cyan" SPACE="CMYK" C="100" M="0" Y="0" K="0"/>
+        <COLOR NAME="Green" SPACE="RGB" R="0" G="255" B="0"/>
+        <COLOR NAME="Magenta" SPACE="CMYK" C="0" M="100" Y="0" K="0"/>
+        <COLOR NAME="New Color" SPACE="CMYK" C="0" M="89.7" Y="86" K="11.5"/>
+        <COLOR NAME="New Color2" SPACE="RGB" R="212" G="175" B="55"/>
+        <COLOR NAME="Red" SPACE="RGB" R="255" G="0" B="0"/>
+        <COLOR NAME="Registration" SPACE="CMYK" C="100" M="100" Y="100" K="100" Register="1"/>
+        <COLOR NAME="Rich Black" SPACE="CMYK" C="60" M="40" Y="40" K="100"/>
+        <COLOR NAME="Warm Black" SPACE="CMYK" C="0" M="60" Y="29.8039215686275" K="100"/>
+        <COLOR NAME="White" SPACE="CMYK" C="0" M="0" Y="0" K="0"/>
+        <COLOR NAME="Yellow" SPACE="CMYK" C="0" M="0" Y="100" K="0"/>
+        <HYPHEN/>
+        <CHARSTYLE CNAME="Default Character Style" DefaultStyle="1" FONT="Arial Regular" FONTSIZE="12" FONTFEATURES="" FEATURES="inherit" FCOLOR="Black" FSHADE="100" HyphenWordMin="3" SCOLOR="Black" BGCOLOR="None" BGSHADE="100" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0" LANGUAGE="en_US"/>
+        <STYLE NAME="Default Paragraph Style" DefaultStyle="1" ALIGN="0" DIRECTION="0" LINESPMode="0" LINESP="15" INDENT="0" RMARGIN="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" Bullet="0" Numeration="0" HyphenConsecutiveLines="2" BCOLOR="None" BSHADE="100"/>
+        <TableStyle NAME="Default Table Style" DefaultStyle="1" FillColor="None" FillShade="100">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </TableStyle>
+        <CellStyle NAME="Default Cell Style" DefaultStyle="1" FillColor="None" FillShade="100" LeftPadding="1" RightPadding="1" TopPadding="1" BottomPadding="1">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </CellStyle>
+        <LAYERS NUMMER="0" LEVEL="0" NAME="Background" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#000000"/>
+        <Printer firstUse="1" toFile="0" useAltPrintCommand="0" outputSeparations="0" useSpotColors="1" useColor="1" mirrorH="0" mirrorV="0" useICC="0" doGCR="0" doClip="0" setDevParam="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" includePDFMarks="1" PSLevel="3" PrintEngine="3" markLength="20" markOffset="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" printer="" filename="" separationName="All" printerCommand=""/>
+        <PDF firstUse="0" Thumbnails="0" Articles="0" Bookmarks="0" Compress="1" CMethod="0" Quality="0" EmbedPDF="0" MirrorH="0" MirrorV="0" Clip="0" rangeSel="0" rangeTxt="" RotateDeg="0" PresentMode="0" RecalcPic="0" FontEmbedding="0" Grayscale="1" RGBMode="0" UseProfiles="0" UseProfiles2="0" Binding="0" PicRes="300" Resolution="300" Version="14" Intent="1" Intent2="0" SolidP="sRGB display profile (ICC v2.2)" ImageP="sRGB display profile (ICC v2.2)" PrintP="ISO Coated v2 300% (basICColor)" InfoString="" BTop="0" BLeft="0" BRight="0" BBottom="0" useDocBleeds="0" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" docInfoMarks="0" markLength="20.0016" markOffset="0" ImagePr="0" PassOwner="" PassUser="" Permissions="-4" Encrypt="0" UseLayers="0" UseLpi="0" UseSpotColors="1" doMultiFile="0" displayBookmarks="0" displayFullscreen="0" displayLayers="0" displayThumbs="0" hideMenuBar="0" hideToolBar="0" fitWindow="0" openAfterExport="1" PageLayout="0" openAction="">
+            <Subset Name="Arial Regular"/>
+            <Subset Name="Bell MT Bold"/>
+            <Subset Name="Bell MT Italic"/>
+            <Subset Name="Bell MT Regular"/>
+            <Subset Name="Courier New Bold"/>
+            <Subset Name="Special Elite Regular"/>
+            <LPI Color="" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Black" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Cyan" Frequency="133" Angle="105" SpotFunction="3"/>
+            <LPI Color="Magenta" Frequency="133" Angle="75" SpotFunction="3"/>
+            <LPI Color="Yellow" Frequency="133" Angle="90" SpotFunction="3"/>
+        </PDF>
+        <DocItemAttributes/>
+        <TablesOfContents/>
+        <NotesStyles>
+            <notesStyle Name="Default" Start="1" Endnotes="0" Type="Type_1_2_3" Range="0" Prefix="" Suffix=")" AutoHeight="1" AutoWidth="1" AutoRemove="1" AutoWeld="1" SuperNote="1" SuperMaster="1" MarksStyle="" NotesStyle=""/>
+        </NotesStyles>
+        <PageSets>
+            <Set Name="Single Page" FirstPage="0" Rows="1" Columns="1"/>
+            <Set Name="Facing Pages" FirstPage="1" Rows="1" Columns="2">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="3-Fold" FirstPage="0" Rows="1" Columns="3">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="4-Fold" FirstPage="0" Rows="1" Columns="4">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle Left"/>
+                <PageNames Name="Middle Right"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+        </PageSets>
+        <Sections>
+            <Section Number="0" Name="Section 1" From="0" To="1" Type="Type_1_2_3" Start="1" Reversed="0" Active="1" FillChar="0" FieldWidth="0"/>
+        </Sections>
+        <MASTERPAGE PAGEXPOS="100.0008" PAGEYPOS="20.0016" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="0" NAM="Normal" MNAM="" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100.0008" PAGEYPOS="20.0016" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="13.0032" BORDERRIGHT="13.0032" BORDERTOP="13.0032" BORDERBOTTOM="13.0032" NUM="0" NAM="" MNAM="Normal" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100.0008" PAGEYPOS="852.0048" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="13.0032" BORDERRIGHT="13.0032" BORDERTOP="13.0032" BORDERBOTTOM="13.0032" NUM="1" NAM="" MNAM="Normal" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <FRAMEOBJECT InID="28855" XPOS="0" YPOS="0" OwnPage="-1" ItemID="198739040" PTYPE="4" WIDTH="275.04" HEIGHT="181.251968503937" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L275.04 0 L275.04 181.252 L0 181.252 L0 0 Z" copath="M0 0 L275.04 0 L275.04 181.252 L0 181.252 L0 0 Z" isInline="1" gXpos="0" gYpos="0" gWidth="275.04" gHeight="181.251968503937" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="10" FONT="Bell MT Regular" FONTSIZE="9"/>
+                <ITEXT FONT="Bell MT Bold" CH="Danya Kogan"/>
+                <para ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Bold" CH="Anti-Kar Aktion"/>
+                <para ALIGN="1" LINESP="10"/>
+                <para ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    Margaret Morrison Street is a beloved dainty throughway within the confines of Carnegie Mellon University bordered by many residence halls, such as Boss, McGill, Scobell, Welch, Henderson, as well as the biological hazard known as “Donner House”. "/>
+                <para/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    A safety analysis run by CMU’s highly esteemed professor Dr. Et Al revealed that the curbs contiguous with the sidewalks that barely anyone uses serve as a potential hazard towards automobiles passing through, thus the sidewalks had to go, expanding the road’s shoulder in the process."/>
+                <para/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    After the university had finished this construction, Dr. Et Al ran a subsequent analysis, this time measuring the road’s level of service. The results were “atrocious”, as the professor said himself. It was obvious what had to happen following this. Carnegie Mellon unveiled its brand new “Margaret Morrison Memorial 30-Lane Highway.” However, more analyses run by the world’s greatest academic suggested that the university has to build more lanes, otherwise the throughway wouldn’t live up to its maximum potential."/>
+                <trail/>
+            </StoryText>
+        </FRAMEOBJECT>
+        <FRAMEOBJECT InID="11351" XPOS="0" YPOS="0" OwnPage="-1" ItemID="199057488" PTYPE="4" WIDTH="275.04" HEIGHT="181.251968503937" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L275.04 0 L275.04 181.252 L0 181.252 L0 0 Z" copath="M0 0 L275.04 0 L275.04 181.252 L0 181.252 L0 0 Z" isInline="1" gXpos="0" gYpos="0" gWidth="275.04" gHeight="181.251968503937" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="10" FONT="Bell MT Regular" FONTSIZE="9"/>
+                <ITEXT FONT="Bell MT Bold" CH="Danya Kogan"/>
+                <para ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Bold" CH="Anti-Kar Aktion"/>
+                <para ALIGN="1" LINESP="10"/>
+                <para ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    Margaret Morrison Street is a beloved dainty throughway within the confines of Carnegie Mellon University bordered by many residence halls, such as Boss, McGill, Scobell, Welch, Henderson, as well as the biological hazard known as “Donner House”. "/>
+                <para/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    A safety analysis run by CMU’s highly esteemed professor Dr. Et Al revealed that the curbs contiguous with the sidewalks that barely anyone uses serve as a potential hazard towards automobiles passing through, thus the sidewalks had to go, expanding the road’s shoulder in the process."/>
+                <para/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" SCALEH="100" SCALEV="100" CH="    After the university had finished this construction, Dr. Et Al ran a subsequent analysis, this time measuring the road’s level of service. The results were “atrocious”, as the professor said himself. It was obvious what had to happen following this. Carnegie Mellon unveiled its brand new “Margaret Morrison Memorial 30-Lane Highway.” However, more analyses run by the world’s greatest academic suggested that the university has to build more lanes, otherwise the throughway wouldn’t live up to its maximum potential."/>
+                <trail/>
+            </StoryText>
+        </FRAMEOBJECT>
+        <PAGEOBJECT XPOS="-228.776359039191" YPOS="983.866291547629" OwnPage="-1" ItemID="199062848" PTYPE="2" WIDTH="152.284450063211" HEIGHT="394.978761061947" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR2="Black" PLINEART="1" LOCALSCX="0.522637037037037" LOCALSCY="0.522637037037037" LOCALX="-1303.46624861342" LOCALY="65.9359655324978" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="postit.png" PRFILE="Embedded GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" path="M0 0 L152.284 0 L152.284 394.979 L0 394.979 L0 0 Z" copath="M0 0 L152.284 0 L152.284 394.979 L0 394.979 L0 0 Z" ImageRes="0" gXpos="-228.776359039191" gYpos="983.866291547629" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1222.56527142857" YPOS="1156.6" OwnPage="-1" ItemID="199802944" PTYPE="2" WIDTH="387.565714285714" HEIGHT="441.051428571428" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.151981884414689" LOCALSCY="0.151981884414689" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.6 Readme - Scotty Doesn't Know/annexed.png" IRENDER="0" EMBEDDED="0" path="M0 0 L387.566 0 L387.566 441.051 L0 441.051 L0 0 Z" copath="M0 0 L387.566 0 L387.566 441.051 L0 441.051 L0 0 Z" gXpos="1222.56527142857" gYpos="1156.6" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1504.19" YPOS="1644.90196850394" OwnPage="-1" ItemID="199808208" PTYPE="2" WIDTH="235.96" HEIGHT="153.899999999997" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.372764612954186" LOCALSCY="0.372764612954186" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.3 Readme Sells Out/images/em.png" PRFILE="GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" EMBEDDED="0" path="M0 0 L235.96 0 L235.96 153.9 L0 153.9 L0 0 Z" copath="M0 0 L235.96 0 L235.96 153.9 L0 153.9 L0 0 Z" ImageRes="0" gXpos="1504.19" gYpos="1644.90196850394" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1045.4" YPOS="1899.99646391678" OwnPage="-1" ItemID="208882192" PTYPE="2" WIDTH="261.0375" HEIGHT="365.47853608322" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR2="Black" PLINEART="1" LOCALSCX="0.350385906040268" LOCALSCY="0.350385906040268" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.3 Readme Sells Out/images/Final  BW lanternfly posster.png" PRFILE="GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" EMBEDDED="0" path="M0 0 L261.038 0 L261.038 365.479 L0 365.479 L0 0 Z" copath="M0 0 L261.038 0 L261.038 365.479 L0 365.479 L0 0 Z" ImageRes="0" gXpos="1045.4" gYpos="1899.99646391678" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1045.4" YPOS="1899.99646391678" OwnPage="-1" ItemID="208887456" PTYPE="2" WIDTH="261.0375" HEIGHT="365.47853608322" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR2="Black" PLINEART="1" LOCALSCX="0.350385906040268" LOCALSCY="0.350385906040268" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.3 Readme Sells Out/images/Final  BW lanternfly posster.png" PRFILE="GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" EMBEDDED="0" path="M0 0 L261.038 0 L261.038 365.479 L0 365.479 L0 0 Z" copath="M0 0 L261.038 0 L261.038 365.479 L0 365.479 L0 0 Z" ImageRes="0" gXpos="1045.4" gYpos="1899.99646391678" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1733" YPOS="1157.375" OwnPage="-1" ItemID="208892720" PTYPE="2" WIDTH="130.9375" HEIGHT="129.25" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.55" LOCALSCY="0.55" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/frame (3).png" PRFILE="Embedded GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" path="M0 0 L130.937 0 L130.937 129.25 L0 129.25 L0 0 Z" copath="M0 0 L130.937 0 L130.937 129.25 L0 129.25 L0 0 Z" ImageRes="0" gXpos="2015.775" gYpos="1518.35" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1715.5875" YPOS="1129.05723425197" OwnPage="-1" ItemID="199786592" PTYPE="4" WIDTH="162" HEIGHT="26.66776574803" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L162 0 L162 26.6678 L0 26.6678 L0 0 Z" copath="M0 0 L162 0 L162 26.6678 L0 26.6678 L0 0 Z" gXpos="2084.57716535433" gYpos="1621.01126968504" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONT="Special Elite Regular" FONTSIZE="24"/>
+                <ITEXT FONT="Special Elite Regular" FONTSIZE="24" CH="Join Readme! "/>
+                <para ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-599.0625" YPOS="1463.375" OwnPage="-1" ItemID="199791952" PTYPE="2" WIDTH="241.0625" HEIGHT="169.434577677225" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.121197838109603" LOCALSCY="0.121197838109603" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.3 Readme Sells Out/images/school_for_blind.png" PRFILE="Embedded sRGB built-in" IRENDER="0" EPROF="Embedded sRGB built-in" path="M0 0 L241.063 0 L241.063 169.435 L0 169.435 L0 0 Z" copath="M0 0 L241.063 0 L241.063 169.435 L0 169.435 L0 0 Z" ImageRes="0" gXpos="-599.0625" gYpos="631.375" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-128.1" YPOS="2843.6875" OwnPage="-1" ItemID="199797216" PTYPE="2" WIDTH="83.0249999999998" HEIGHT="148.0625" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.110742333582648" LOCALSCY="0.110742333582648" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/KGB.png" IRENDER="0" EMBEDDED="0" path="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" copath="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" gXpos="-128.1" gYpos="347.6875" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-128.1" YPOS="2843.6875" OwnPage="-1" ItemID="209504784" PTYPE="2" WIDTH="83.0249999999998" HEIGHT="148.0625" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.110742333582648" LOCALSCY="0.110742333582648" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/KGB.png" IRENDER="0" EMBEDDED="0" path="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" copath="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" gXpos="-128.1" gYpos="347.6875" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-128.1" YPOS="2843.6875" OwnPage="-1" ItemID="209510048" PTYPE="2" WIDTH="83.0249999999998" HEIGHT="148.0625" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.110742333582648" LOCALSCY="0.110742333582648" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/KGB.png" IRENDER="0" EMBEDDED="0" path="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" copath="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" gXpos="-128.1" gYpos="347.6875" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-128.1" YPOS="2843.6875" OwnPage="-1" ItemID="209515312" PTYPE="2" WIDTH="83.0249999999998" HEIGHT="148.0625" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.110742333582648" LOCALSCY="0.110742333582648" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/KGB.png" IRENDER="0" EMBEDDED="0" path="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" copath="M0 0 L83.025 0 L83.025 148.063 L0 148.063 L0 0 Z" gXpos="-128.1" gYpos="347.6875" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1623.4375" YPOS="915.625" OwnPage="-1" ItemID="199436480" PTYPE="2" WIDTH="249.625" HEIGHT="201.375" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.151287878787879" LOCALSCY="0.151287878787879" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.3 Readme Sells Out/images/KGB Ads for ReadMe_20260127_173406_0000.png" PRFILE="Embedded sRGB built-in" IRENDER="0" EPROF="Embedded sRGB built-in" path="M0 0 L249.625 0 L249.625 201.375 L0 201.375 L0 0 Z" copath="M0 0 L249.625 0 L249.625 201.375 L0 201.375 L0 0 Z" gXpos="1623.4375" gYpos="915.625" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1619.9" YPOS="1126.6875" OwnPage="-1" ItemID="199441744" PTYPE="2" WIDTH="94.0374999999998" HEIGHT="159.4375" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" TEXTFLOWMODE="1" LOCALSCX="0.119250186985789" LOCALSCY="0.119250186985789" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/relevant_images/KGB.png" IRENDER="0" EMBEDDED="0" path="M0 0 L94.0375 0 L94.0375 159.437 L0 159.437 L0 0 Z" copath="M0 0 L94.0375 0 L94.0375 159.438 L0 159.438 L0 0 Z" gXpos="1619.9" gYpos="-1369.3125" gWidth="66.7553808526368" gHeight="95.4643" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="849.6242" YPOS="1115.1843" OwnPage="-1" ItemID="199463360" PTYPE="2" WIDTH="232.0625" HEIGHT="397.062100000001" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.24" LOCALSCY="0.24" LOCALX="-72" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="../OneDrive/Documents/GitHub/readme-layout/Vol5/OneDrive/Documents/GitHub/readme-layout/Vol5/5.6 Readme - Scotty Doesn't Know/5.5 images/How to Deal with Those Fuckass Scooters.png" IRENDER="0" EMBEDDED="0" path="M0 0 L232.062 0 L232.062 397.062 L0 397.062 L0 0 Z" copath="M0 0 L232.062 0 L232.062 397.062 L0 397.062 L0 0 Z" gXpos="849.6242" gYpos="1947.1875" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="112.3864" YPOS="864.88935384615" OwnPage="1" ItemID="199482480" PTYPE="4" WIDTH="586.374661946903" HEIGHT="39.6752479237616" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L586.375 0 L586.375 39.6752 L0 39.6752 L0 0 Z" copath="M0 0 L586.376 0 L586.376 39.675 L0 39.675 L0 0 Z" gXpos="112.3864" gYpos="864.88615384615" gWidth="282.55" gHeight="45.4146798798563" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="92" KERN="-8"/>
+                <ITEXT SCALEH="92" KERN="-8" CH="Senate Majority Leader debate rages on"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="425.203539823009" YPOS="1184.97168141593" OwnPage="1" ItemID="209611184" PTYPE="4" WIDTH="273.830505309734" HEIGHT="64.4331185840736" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L273.831 0 L273.831 64.4331 L0 64.4331 L0 0 Z" copath="M0 0 L273.832 0 L273.832 64.4331 L0 64.4331 L0 0 Z" gXpos="938.389139823009" gYpos="77.5124814159273" gWidth="282.55" gHeight="45.4146798798563" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="88" KERN="-9"/>
+                <ITEXT CH="The winter coat of the future"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="424.8008" YPOS="1246.15221238938" OwnPage="1" ItemID="209614000" PTYPE="4" WIDTH="274.458023893805" HEIGHT="384" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L274.458 0 L274.458 384 L0 384 L0 0 Z" copath="M0 0 L274.458 0 L274.458 384 L0 384 L0 0 Z" gXpos="424.8008" gYpos="1246.15221238937" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Baili Jiang"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Cold Blooded Mammal"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="   We have a most pernicious issue on our hands every winter: every winter coat is insufficient. Those cool leather jackets that you can wear during the summer and autumn are woefully inadequate for keeping our ribs unfrozen. Windbreakers do not work as their name suggests and do not, in fact, give you superpowers. And those heavy parkas do a great job of triggering the onset of five gallons of sweat the moment you step indoors. And worst of all, none of these coats transmit enough carbon monoxide to that smelly guy eating a Protein Power Wrap from ABP sitting next to you in CS lecture (even worse if they are wearing shorts in cold weather)."/>
+                <para/>
+                <ITEXT CH="    At least, not until now. Because in the past three months, a rogue faction of the CMU Fashion Club has invented not one, but two ultimate winter coats. Best of all, the patent is public, meaning even YOU, a dude without an engineering degree (or maybe you do, not judging), can create the coat from scratch. You’ll never have to worry about frostbite again. "/>
+                <para/>
+                <ITEXT CH="    For the first design, you will procure either a 28-ounce can of propane, a 500 mL container of isopropyl alcohol, or another carbon-based fuel supply. Attach a fuel line to the opening (or create one yourself; don’t be scared and don’t get dirty thoughts) and connect it to a 4-stroke combustion engine with a fan attachment."/>
+                <para/>
+                <ITEXT CH="    Then, attach a bunch of miscellaneous USB-C cords and wires to the engine and onto an LED display that has an outlet for a power supply. Glue or tape everything together, then attach it to a custom wire frame that can rest on your shoulders. Finally, add an exhaust pipe that doubles as your left sleeve, and what you’re left with is a functional and energy-efficient winter coat that also allows you to cast clouds of carbon monoxide like you’re Gandalf. "/>
+                <para/>
+                <ITEXT CH="    The second design is significantly lighter but at the cost of having little to no emissions whatsoever. Instead of the carbon-based fuel source, acquire some 3 mm diameter tungsten filaments, a large quartz envelope, and lots of nichrome resistance wire. The rest of the materials follow from the first design, and what you’re left with is a breezy coat that has about 97% heat efficiency and is also 5 pounds lighter. If you want to get rid of even more weight, consider ditching the DHT11 sensor for temperature control and use a screwdriver to turn the heat all the way up."/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="167.60617368421" YPOS="188.7776" OwnPage="0" ItemID="211218480" PTYPE="6" WIDTH="232.463157894737" HEIGHT="22.7150315789474" FRTYPE="0" CLIPEDIT="0" PWIDTH="0" PCOLOR="White" PLINEART="1" PLINEEND="32" path="M0 0 L232.463 0 L232.463 22.715 L0 22.715 L0 0 Z" copath="M0 0 L232.463 0 L232.463 22.715 L0 22.715 L0 0 Z" gXpos="167.60617368421" gYpos="188.7776" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="-321.9033" YPOS="146.32010393701" OwnPage="-1" ItemID="211221200" PTYPE="4" WIDTH="291.142238053097" HEIGHT="63.9453827886537" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L291.142 0 L291.142 63.9454 L0 63.9454 L0 0 Z" copath="M0 0 L291.145 0 L291.145 63.9455 L0 63.9455 L0 0 Z" gXpos="-321.9033" gYpos="146.32010393701" gWidth="282.55" gHeight="45.4146798798563" ALIGN="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="0" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="90" KERN="-10"/>
+                <ITEXT SCALEH="90" KERN="-10" CH="The Tri-Wheelers of Pittsburgh"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="114.690265486726" YPOS="1181.408" OwnPage="1" ItemID="199447008" PTYPE="4" WIDTH="302.017699115044" HEIGHT="452.015008849558" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L302.018 0 L302.018 452.015 L0 452.015 L0 0 Z" copath="M0 0 L302.018 0 L302.018 452.015 L0 452.015 L0 0 Z" gXpos="114.690265486726" gYpos="1181.40799999999" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Josh Manufactures Mediocrity"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="In the Bottomless Pitt "/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    The 71C was packed wall-to-wall with students emigrating out of our campus. I usually tolerate the crowded buses with the aid of my phone, but I was feeling particularly overstimulated today. I got off a few stops early, and decided to take a stroll through the neighborhood I have supposedly lived in for the last 3 semesters. I must admit that I’ve spent little time exploring Pitt’s campus or mingling with its students, and the only exposure I’ve had thus far was the obnoxiously large slice of Oakland’s skyline that is the Cathedral of Learning."/>
+                <para/>
+                <ITEXT CH="    I stepped out to an unfamiliar place, a place people called Oakland. The bus stop took me to a cafe next to another cafe. I was not aware that this extreme abundance of cafes was allowed on a campus. The wonder! The wonder! The incessant calm chatter coming from these coffee shops reminded me of La Prima; the only difference between the two was that these people didn’t seem like they had somewhere to go. CMU was isolated from the rest of the world. I was comforted by that fact. On the contrary, I wouldn’t have known if I had stepped foot onto Pitt’s campus and left the rest of the city of Pittsburgh."/>
+                <para/>
+                <ITEXT CH="    I expected the lives of Pitt students to be not too dissimilar from ours—spending their days studying in the library, doing research, and doing leetcode questions to prep for interviews. Frankly, the first thing that came as a shock to me was the number of students outside of the buildings. Perhaps they’re out to enjoy a particularly sunny day? But the weather wasn’t exactly exemplary. I wondered then if the power had gone out inside one of their buildings. But the classrooms were still radiating with fluorescent light."/>
+                <para/>
+                <ITEXT CH="    While strolling down Forbes, I began to hear sounds—familiar yet different; rhythmic yet rowdy. As I walked towards the source of these sounds, I realized that it must be some form of music! How quaint. But it was nothing like the Margaret Morrison rehearsal rooms that I had come to know; there was no quiet practice to be found here at all—there was a small band playing ska music, along with a loud audience watching and listening to their every note! How were the players not getting distracted from their music studies? At any rate, they would probably be getting a high B in their Eurhythmics III course, I thought to myself. Getting overwhelmed by the cacophony, I continued on to see what other wonders lied in Pitt."/>
+                <para/>
+                <ITEXT CH="    I thought to myself, “Why didn’t they concern themselves with the quality of their performance?” Why are they not striving for a better performance? I considered that perhaps these students acquired their self-worth from other sources. However, I myself could not comprehend what metrics they would use, if not academics, accolades, and all-nighters. They seemed to live so carefreely: not giving a thought to deadlines, not agonizing over their grades, and not caring that they were using their frisbee field for football."/>
+                <para/>
+                <ITEXT CH="    As I resume my comparatively fast-paced life back at Carnegie Mellon, these thoughts of Pitt haunt me to this day."/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="394.954399115044" YPOS="472.32010393701" OwnPage="0" ItemID="199449824" PTYPE="4" WIDTH="302.763800884956" HEIGHT="95.9347633196272" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L302.764 0 L302.764 95.9348 L0 95.9348 L0 0 Z" copath="M0 0 L302.766 0 L302.766 95.9349 L0 95.9349 L0 0 Z" gXpos="394.954399115044" gYpos="472.32010393701" gWidth="282.55" gHeight="45.4146798798563" ALIGN="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="0" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="88" KERN="-9"/>
+                <ITEXT CH="Enciclopedia Cientifica: skulls of Iratus Avis"/>
+                <para ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="115.270796460177" YPOS="448.0016" OwnPage="0" ItemID="199452640" PTYPE="4" WIDTH="272.941592920354" HEIGHT="346.518753982301" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L272.942 0 L272.942 346.519 L0 346.519 L0 0 Z" copath="M0 0 L272.942 0 L272.942 346.519 L0 346.519 L0 0 Z" gXpos="115.270796460177" gYpos="448.001599999987" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Taylor Ren"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Drinking "/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="It’s 10pm and I need beer."/>
+                <para/>
+                <para/>
+                <ITEXT CH="I take the 71C to Friendship Beer Distributor, a beer shop across the street from Aldi, and next to an abandoned building, not exactly the sexiest location in Pittsburgh."/>
+                <para/>
+                <para/>
+                <ITEXT CH="I get out of the bus, and I notice him - a guy with buzz cut, black hoodie, and sweat pants that I can’t remember the color of. He walks slowly, I pass him, and finally get to take a look at his face - some noticeable wrinkles on his forehead, probably in his 40s, transparent glass frame. His expression seems pleasant enough, but there’s a tiredness in his eyes. "/>
+                <para/>
+                <para/>
+                <ITEXT CH="I walked into the store, and what a surprise, he enters shortly after. "/>
+                <para/>
+                <para/>
+                <ITEXT CH="I set my eye on what I came for – a case of "/>
+                <ITEXT FONT="Bell MT Bold" CH="Iron City"/>
+                <ITEXT CH=", how lucky I am to live in a city that still produces decent beer."/>
+                <para/>
+                <para/>
+                <ITEXT CH="He disappears into the fridge."/>
+                <para/>
+                <para/>
+                <ITEXT CH="I pay for my beer, head back to the bus stop and sit down on the bench."/>
+                <para/>
+                <para/>
+                <ITEXT CH="Just a couple minutes later, I see him once again. "/>
+                <para/>
+                <para/>
+                <ITEXT CH="After some hesitation, he sits down next to me."/>
+                <para/>
+                <para/>
+                <ITEXT CH="It’s 10:20pm, just two men, each holding some "/>
+                <ITEXT FONT="Bell MT Bold" CH="Iron City"/>
+                <ITEXT CH=" beer, sitting at the same bus stop."/>
+                <para/>
+                <ITEXT CH="He opens a cold "/>
+                <ITEXT FONT="Bell MT Bold" CH="Iron City"/>
+                <ITEXT CH="."/>
+                <para/>
+                <ITEXT CH="The smell of malt drifts through the air."/>
+                <para/>
+                <ITEXT CH="I start to wonder, is there really anything different between me and him."/>
+                <para/>
+                <para/>
+                <ITEXT CH="The 71C arrives, I get up and get on."/>
+                <para/>
+                <para/>
+                <ITEXT CH="To my surprise, he doesn’t."/>
+                <para/>
+                <para/>
+                <ITEXT CH="I guess there was a difference after all. "/>
+                <para/>
+                <para/>
+                <ITEXT CH="I was going home."/>
+                <para/>
+                <para/>
+                <ITEXT CH="He had nowhere to go."/>
+                <para/>
+                <para/>
+                <ITEXT CH="I get home, and chug an "/>
+                <ITEXT FONT="Bell MT Bold" CH="Iron City"/>
+                <ITEXT CH="."/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Bell MT Bold" CH="Iron City"/>
+                <ITEXT CH=", it’s good cold or warm."/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="392.278292920354" YPOS="34.162831858407" OwnPage="0" ItemID="199455456" PTYPE="2" WIDTH="306.615907079646" HEIGHT="200.673664962547" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.112108192716507" LOCALSCY="0.112108192716507" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="Images/Exploded View [grayscale].png" PRFILE="Embedded Display P3" IRENDER="0" EPROF="Embedded Display P3" path="M0 0 L306.616 0 L306.616 200.674 L0 200.674 L0 0 Z" copath="M0 0 L306.616 0 L306.616 200.674 L0 200.674 L0 0 Z" gXpos="392.278292920354" gYpos="866.166031858407" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-436.6136" YPOS="1061.88935384615" OwnPage="-1" ItemID="209594784" PTYPE="4" WIDTH="305.2943" HEIGHT="36.0066461538497" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L305.294 0 L305.294 36.0066 L0 36.0066 L0 0 Z" copath="M0 0 L305.295 0 L305.295 36.0064 L0 36.0064 L0 0 Z" gXpos="-436.6136" gYpos="1061.88615384615" gWidth="282.55" gHeight="45.4146798798563" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="90" KERN="-10"/>
+                <ITEXT SCALEH="90" KERN="-10" CH="THE FUNNIEST JOKE EVER"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-307.339089473684" YPOS="1513.848" OwnPage="-1" ItemID="209605808" PTYPE="4" WIDTH="320.339889473684" HEIGHT="181.741300397187" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L320.34 0 L320.34 181.741 L0 181.741 L0 0 Z" copath="M0 0 L320.34 0 L320.34 181.741 L0 181.741 L0 0 Z" gXpos="-307.339089473684" gYpos="1513.84799999999" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Alex Soda"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Conflict of interest free!"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    Rabbits have officially claimed squatters’ rights on the CMU Mall and CFA Lawn following years of occupation. The invasive creatures were first introduced fifty years ago when a freshman living in Mudge brought their hobby rabbit farm to campus. The university initially tried to contain them, but efforts ceased after a particularly short member of Furries@CMU was mistakenly shot."/>
+                <para/>
+                <ITEXT CH="    Meanwhile, the rabbits continue to stake their claim on the land. They said (through a monkey that knows sign language), “PA Code § 5530 is clear that the rabbits have the right to live on CMU campus for eternity.&quot; CMU strongly disagrees: “We are closely consulting with our university lawyer to get these vermin off our holy land,” said a CMU spokesperson. “He’s very busy though, so it might be a bit.” "/>
+                <para/>
+                <ITEXT CH="    Using their newfound rights, the rabbits have already enlisted the help of the deer (also seeking squatters’ rights) to replant the Mall trees and construct a large model of a killer rabbit in front of the CFA. “You’re never putting up another tent on the CFA Lawn,” the rabbits taunted. CMU is currently working on a proposal to move the killer robot somewhere which satisfies all members of the community."/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-268.176359039191" YPOS="1058.86629154763" OwnPage="-1" ItemID="215355424" PTYPE="2" WIDTH="152.284450063211" HEIGHT="394.978761061947" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR2="Black" PLINEART="1" LOCALSCX="0.522637037037037" LOCALSCY="0.522637037037037" LOCALX="-1303.46624861342" LOCALY="65.9359655324978" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="postit.png" PRFILE="Embedded GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" path="M0 0 L152.284 0 L152.284 394.979 L0 394.979 L0 0 Z" copath="M0 0 L152.284 0 L152.284 394.979 L0 394.979 L0 0 Z" ImageRes="0" gXpos="-268.176359039191" gYpos="1058.86629154763" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="725.3527" YPOS="830.247707476833" OwnPage="-1" ItemID="214675104" PTYPE="2" WIDTH="265.530902654867" HEIGHT="337.061946902655" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.204279967819791" LOCALSCY="0.204279967819791" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="KGB Ad.png" IRENDER="0" EMBEDDED="0" path="M0 0 L265.531 0 L265.531 337.062 L0 337.062 L0 0 Z" copath="M0 0 L265.531 0 L265.531 337.062 L0 337.062 L0 0 Z" ImageRes="0" gXpos="725.3527" gYpos="1662.25090747683" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="748.392" YPOS="1422.024" OwnPage="-1" ItemID="214669440" PTYPE="2" WIDTH="269.568" HEIGHT="199.632" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.117972866520788" LOCALSCY="0.117972866520788" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="babycar copygrey.png" IRENDER="0" EMBEDDED="0" path="M0 0 L269.568 0 L269.568 199.632 L0 199.632 L0 0 Z" copath="M0 0 L269.568 0 L269.568 199.632 L0 199.632 L0 0 Z" gXpos="748.392" gYpos="1422.024" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="813.209598230088" YPOS="1069.95112212389" OwnPage="-1" ItemID="214429680" PTYPE="4" WIDTH="269.635066371682" HEIGHT="21.2612672566395" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L269.635 0 L269.635 21.2613 L0 21.2613 L0 0 Z" copath="M0 0 L269.635 0 L269.635 21.2613 L0 21.2613 L0 0 Z" gXpos="813.209598230088" gYpos="2733.95752212388" gWidth="0" gHeight="0" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="10" FONT="Bell MT Italic" FONTSIZE="9"/>
+                <ITEXT FONT="Bell MT Bold" CH="Gavin Radford"/>
+                <ITEXT CH=" "/>
+                <ITEXT FONT="Bell MT Regular" CH="//"/>
+                <ITEXT CH=" CIT condemns new campus: “bridge between pittsburgh and miami” totally impractical"/>
+                <para ALIGN="1" LINESP="10"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="816.564" YPOS="739.3792" OwnPage="-1" ItemID="214677936" PTYPE="6" WIDTH="210.0464" HEIGHT="14.976" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR2="Black" PLINEART="1" path="M0 0 L210.046 0 L210.046 14.976 L0 14.976 L0 0 Z" copath="M0 0 L210.046 0 L210.046 14.976 L0 14.976 L0 0 Z" gXpos="816.564" gYpos="1571.3824" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="735.0967" YPOS="7.32010393701" OwnPage="-1" ItemID="214432496" PTYPE="4" WIDTH="283.9041" HEIGHT="66.6046960629899" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L283.904 0 L283.904 66.6047 L0 66.6047 L0 0 Z" copath="M0 0 L283.907 0 L283.907 66.6048 L0 66.6048 L0 0 Z" gXpos="735.0967" gYpos="7.32010393701" gWidth="282.55" gHeight="45.4146798798563" ALIGN="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="0" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="88" KERN="-9"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="734.212389380531" YPOS="572.208" OwnPage="-1" ItemID="214435312" PTYPE="4" WIDTH="291.691610619469" HEIGHT="90.9689110166561" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L291.692 0 L291.692 90.9689 L0 90.9689 L0 0 Z" copath="M0 0 L291.692 0 L291.692 90.9689 L0 90.9689 L0 0 Z" gXpos="734.212389380531" gYpos="572.207999999987" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Auntie ReadME Jr."/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="M.D., Toca Boca University "/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT FONT="Bell MT Bold" CH="Fridged:"/>
+                <ITEXT CH=" I need your help. I was exploring the world with my mouth (don’t judge me, sensorimotor things) when I happened upon the coolest-looking magnet in the known universe. It was perfectly gullet-sized, so I had no choice but to pop it in there. One thing led to another and I swallowed it. Maybe it’s the hypochondriac in me, but I feel like that can’t be good. What should I do?"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-207.309734513274" YPOS="410.716814159292" OwnPage="-1" ItemID="214672272" PTYPE="2" WIDTH="283.53982300885" HEIGHT="161.557441990107" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.221515486725664" LOCALSCY="0.221515486725664" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="blanki.png" PRFILE="Embedded sRGB built-in" IRENDER="0" EPROF="Embedded sRGB built-in" path="M0 0 L283.54 0 L283.54 161.557 L0 161.557 L0 0 Z" copath="M0 0 L283.54 0 L283.54 161.557 L0 161.557 L0 0 Z" gXpos="-207.309734513274" gYpos="410.716814159292" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-271.91592920354" YPOS="658.59203539823" OwnPage="-1" ItemID="214680768" PTYPE="2" WIDTH="124.773868141593" HEIGHT="117.91276460177" FRTYPE="1" CLIPEDIT="1" PWIDTH="1" PCOLOR2="Black" PLINEART="37" LOCALSCX="0.307064491150443" LOCALSCY="0.307064491150443" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../../relevant_images/Readme_logo_attempt_-_base_layer_Original.png" PRFILE="Embedded sRGB built-in" IRENDER="0" EPROF="Embedded sRGB built-in" NUMDASH="2" DASHS="0.1 0.1 " DASHOFF="0" path="M124.774 58.9564 C124.774 91.5183 96.8435 117.913 62.3869 117.913 C27.9316 117.913 0 91.5183 0 58.9564 C0 26.3957 27.9316 0 62.3869 0 C96.8435 0 124.774 26.3957 124.774 58.9564 Z" copath="M124.774 58.9565 C124.774 91.5184 96.8435 117.912 62.387 117.912 C27.9317 117.912 0 91.5184 0 58.9565 C0 26.3957 27.9317 0 62.387 0 C96.8435 0 124.774 26.3957 124.774 58.9565 Z" ImageRes="0" gXpos="-271.91592920354" gYpos="658.59203539823" gWidth="120.134" gHeight="142.135490333937" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="-142.496928318584" YPOS="666.864233488202" OwnPage="-1" ItemID="214603856" PTYPE="4" WIDTH="140.176991150442" HEIGHT="71.0688316767215" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L140.177 0 L140.177 71.0688 L0 71.0688 L0 0 Z" copath="M0 0 L140.177 0 L140.177 71.0681 L0 71.0681 L0 0 Z" gXpos="-142.496928318584" gYpos="666.864233488202" gWidth="152.064" gHeight="80.2949321289525" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="10" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" BulletStr="•" Numeration="0" FONT="Bell MT Regular" FONTSIZE="9"/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" CH="Bored? Single? Looking for love at Carnegie Mellon? Forget that, come write satire for readme! No experience required or requested. We're always looking for clowns, funny guys, smart-alecks, layout artists, "/>
+                <ITEXT CH="and our own $3 billion."/>
+                <para ALIGN="1" LINESP="10"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-139.443830973451" YPOS="738.582569378726" OwnPage="-1" ItemID="214405120" PTYPE="4" WIDTH="134.761061946903" HEIGHT="36.6899969929553" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L134.761 0 L134.761 36.69 L0 36.69 L0 0 Z" copath="M0 0 L134.761 0 L134.761 36.6902 L0 36.6902 L0 0 Z" gXpos="-139.443830973451" gYpos="738.582569378726" gWidth="102.224" gHeight="45.0542397131334" ALIGN="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="0" LINESP="10" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" BulletStr="•" Numeration="0" FONT="Bell MT Regular" FONTSIZE="9"/>
+                <ITEXT FONT="Bell MT Regular" FONTSIZE="9" CH="We're looking for you and your skills, or lack thereof, Saturdays at 5 in DH"/>
+                <ITEXT CH="1211"/>
+                <para ALIGN="1" LINESP="10"/>
+                <para ALIGN="1" LINESP="10"/>
+                <para ALIGN="1" LINESP="10"/>
+                <para ALIGN="1" LINESP="10"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="808.68891238938" YPOS="872.584243507175" OwnPage="-1" ItemID="186593456" PTYPE="2" WIDTH="276.194690265487" HEIGHT="238.420556492826" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.347414704736462" LOCALSCY="0.347414704736462" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="Screenshot_2026-10-06_210014.png" PRFILE="Embedded sRGB built-in" IRENDER="0" EPROF="Embedded sRGB built-in" path="M0 0 L276.195 0 L276.195 238.421 L0 238.421 L0 0 Z" copath="M0 0 L276.195 0 L276.195 238.421 L0 238.421 L0 0 Z" ImageRes="0" gXpos="808.68891238938" gYpos="872.584243507175" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="113.809013527181" YPOS="33.68935384615" OwnPage="0" ItemID="214407936" PTYPE="4" WIDTH="271.842730720607" HEIGHT="61.5389647379208" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L271.843 0 L271.843 61.539 L0 61.539 L0 0 Z" copath="M0 0 L271.843 0 L271.843 61.5386 L0 61.5386 L0 0 Z" gXpos="113.809013527181" gYpos="33.68935384615" gWidth="285.061061200682" gHeight="67.4114509758158" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="90" KERN="-10"/>
+                <ITEXT SCALEH="90" KERN="-10" CH="On the origin of math majors"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="-193.85587863464" YPOS="1138.376" OwnPage="-1" ItemID="186596288" PTYPE="4" WIDTH="149.643489254109" HEIGHT="392.588521636125" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L149.643 0 L149.643 392.589 L0 392.589 L0 0 Z" copath="M0 0 L149.643 0 L149.643 392.589 L0 392.589 L0 0 Z" gXpos="-193.85587863464" gYpos="1138.37599999999" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Point"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Bartholomew Thistlewick "/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    Minimalism has its place in artistic movements, there is no doubt that some of the most influential art works of modern times were inspired by minimalism; one need not look further than the works of Yves Klein to see this. But minimalism is not content being kept in the confinement of an art gallery. It has broken free and run rampant across architecture, flags, really every form of symbol.. Compare The Empire State Building to the AMA Plaza: where’s the personality? The inspiration? In his pursuit of rationality, van der Rohe removed the “art” from architecture. We’re left with nothing more than “chiecture”. Apollodorus of Damascus would be rolling in his grave. This trend extends to logo designs, a seeming symbol of the increasingly distant, corporate feel of mass corporations. Iconic symbols morph into three lines and, if we’re lucky, a circle Or even flags! Look at the flag redesigns. We see character, charm, every ounce of patriotism gone, in favor of three lines because the emblem was too complicated. Must we erase every trace of creativity! How long until  every ID is colorless and bland? How long until every building is a beige rectangle? How long until every article in a satire newspaper must be written to fit the absolute minimum amount of text necessary to  "/>
+                <para ALIGN="0"/>
+                <ITEXT CH="—Cut To Save Space—"/>
+                <para ALIGN="1"/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="113.185840707965" YPOS="955.376" OwnPage="1" ItemID="186604784" PTYPE="4" WIDTH="303.012389380531" HEIGHT="209.6288" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L303.012 0 L303.012 209.629 L0 209.629 L0 0 Z" copath="M0 0 L303.012 0 L303.012 209.629 L0 209.629 L0 0 Z" gXpos="113.185840707965" gYpos="955.375999999987" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Chuck Schumer"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="   "/>
+                <ITEXT FONT="Bell MT Bold" CH=" Sen. Melinda Carney (M-SE)"/>
+                <ITEXT CH=" was elected two years ago, serving in one of the most contested seats in the nation. She said: “Golly GEE, let’s give it up for van Hollen, another straight white man, coming to control and oppress the nation. Who could have seen that coming. I will be voting for Chuck Schumer.”"/>
+                <para/>
+                <ITEXT CH="    "/>
+                <ITEXT FONT="Bell MT Bold" CH="Sen. Logan McBride (R-ML)"/>
+                <ITEXT CH=" has represented the deep-south state of Mulstern for many years and has never faced a serious challenger. When a reporter asked, he said: “Me? Why the fuck should I care? I’m a Republican, I don’t care who leads the Democrats, so long as it isn’t that [REDACTED] Cortez woman. Wait, who are you again?”"/>
+                <para/>
+                <ITEXT CH="    "/>
+                <ITEXT FONT="Bell MT Bold" CH="Sen. Kerry Vasquez (D-DE)"/>
+                <ITEXT CH=" has frequently drawn media attention over her eight-year tenure in the Bundestag with her calls for climate justice and regulatory reform. As she explained: “It was one simple question. ‘What is your favorite color?’ Schumer spent an hour deciding between green and red—the two fakest colors I might add. Van Hollen immediately gave the correct answer that beauty is in the eye of the beholder. I’ll be voting for him this Congress.”"/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="113.113691150442" YPOS="1142.88935384615" OwnPage="1" ItemID="186607616" PTYPE="4" WIDTH="302.867256637168" HEIGHT="35.3431829606452" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L302.867 0 L302.867 35.3432 L0 35.3432 L0 0 Z" copath="M0 0 L302.867 0 L302.867 35.343 L0 35.343 L0 0 Z" gXpos="113.113691150442" gYpos="1142.88615384615" gWidth="282.55" gHeight="45.4146798798563" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="92" KERN="-8"/>
+                <ITEXT SCALEH="92" KERN="-8" CH="Lark of Starkness"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="113.185840707965" YPOS="899.776" OwnPage="1" ItemID="186610448" PTYPE="4" WIDTH="584.725663716814" HEIGHT="55.0098407079649" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L584.726 0 L584.726 55.0098 L0 55.0098 L0 0 Z" copath="M0 0 L584.726 0 L584.726 55.0098 L0 55.0098 L0 0 Z" gXpos="113.185840707965" gYpos="899.77599999999" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" ALIGN="1" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Alex Soda"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Absolutely Floored"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para ALIGN="1"/>
+                <ITEXT CH="    An important election is coming up for the Senate Majority Leader between Chuck Schumer (D-NY) and Chris van Hollen (D-MD). Let’s meet a few different senators and hear what they have to say about the candidates."/>
+                <para ALIGN="0"/>
+                <para ALIGN="0"/>
+                <para ALIGN="0"/>
+                <para ALIGN="1"/>
+                <para ALIGN="1"/>
+                <para ALIGN="1"/>
+                <para ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="115.048167771699" YPOS="98.6408806753161" OwnPage="0" ItemID="186599120" PTYPE="4" WIDTH="270.527053467239" HEIGHT="284.992747643268" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L270.527 0 L270.527 284.993 L0 284.993 L0 0 Z" copath="M0 0 L270.528 0 L270.528 284.993 L0 284.993 L0 0 Z" gXpos="115.048167771699" gYpos="98.6408806753161" gWidth="285.366408334496" gHeight="472.89178255373" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Alex Soda"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Delightfully Devilish"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    Have you ever noticed how many math students there are? As far as I know, this question has been quietly whispered by undergraduate students here for years, but never answered. But now I have the truth! I’ve been to hell and back to get this information, and everyone needs to know."/>
+                <para/>
+                <ITEXT CH="    Through no small feat, I have obtained an internal Math Department document explaining just how they have so many students. It was made on a typewriter—I guess they didn’t trust this information to be on the internet at all. By the looks of it, the Department got their hands on The Axiom of Choice about thirty years ago. The document just says that they got it following “a fierce battle with a neighboring university.”"/>
+                <para/>
+                <ITEXT CH="    Having The Axiom has allowed them to tap into the immense power of the Banach-Tarsky Paradox. They could, in theory, duplicate anything at will. But it took them a few years to actually figure out how. Look back at math theses in the years following their acquisition, and you’ll find a record of their struggles and successes. A Physical Application of the Banach-Tarsky Paradox (1999) and The Generalized Banach-Tarsky Transformation (2003) seem to be the most important breakthroughs. Today, the more senior math professors can use The Axiom to make a copy of any object."/>
+                <para/>
+                <ITEXT CH="    And that’s where the math students come from—Warner Hall doesn’t admit them, the Math Department creates them. It’s an atrocity, and everyone needs to know the truth. So, whenever you see a math major in the hallways, just remember: they aren’t natural, they aren’t rational, and you can’t trust them. Remain ever vigilant against this threat in our community."/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="453.859756692914" YPOS="-6.39840000000004" OwnPage="-1" ItemID="186613280" PTYPE="4" WIDTH="189.482086614173" HEIGHT="15.0645669291338" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L189.482 0 L189.482 15.0646 L0 15.0646 L0 0 Z" copath="M0 0 L189.482 0 L189.482 15.0646 L0 15.0646 L0 0 Z" gXpos="453.859756692914" gYpos="-6.39840000000004" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Courier New Bold" FONTSIZE="9" CH="All the news unfit to print"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="390.258823893805" YPOS="238.0016" OwnPage="0" ItemID="186601952" PTYPE="4" WIDTH="307.762592475336" HEIGHT="91.6408778761061" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L307.763 0 L307.763 91.6409 L0 91.6409 L0 0 Z" copath="M0 0 L307.765 0 L307.765 91.6409 L0 91.6409 L0 0 Z" gXpos="390.258823893805" gYpos="238.0016" gWidth="290.941353537283" gHeight="80.0920838698184" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="88" KERN="-9"/>
+                <ITEXT CH="Tales from Beyond Frick Park X: A Farewell to Seats"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="391.788027433628" YPOS="333.635398230089" OwnPage="0" ItemID="186621776" PTYPE="4" WIDTH="306.470771268674" HEIGHT="129.309734513274" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L306.471 0 L306.471 129.31 L0 129.31 L0 0 Z" copath="M0 0 L306.471 0 L306.471 129.31 L0 129.31 L0 0 Z" gXpos="391.788027433628" gYpos="333.635398230089" gWidth="289.364104195394" gHeight="311.572338016109" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Surely Jacks Son"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="The Audience Also Rises"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    The play was not good. At curtainfall a man in the front row stood to get his coat before the rush. The woman beside him stood, and those behind them stood to see beyond, and the people behind those people stood too, and the whole audience was on its feet. The actors stood and basked it all in. The woman who had played the donkey began to cry. She had not managed to cry in the second act. The man tried to get to the aisle and his jacket, but his neighbor was clapping and he could not ask her to move. He clapped too. It would have been rude not to. The players bowed for eight minutes. At the coat check he was last and his neighbor was second-to-last. She asked why he had not gone past. She had stood to let him out."/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="778.777407964602" YPOS="1035.25840707965" OwnPage="-1" ItemID="186616112" PTYPE="2" WIDTH="275.681415929203" HEIGHT="132.346902654867" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.11573527117095" LOCALSCY="0.11573527117095" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="bridge-03.png" IRENDER="0" EMBEDDED="0" path="M0 0 L275.681 0 L275.681 132.347 L0 132.347 L0 0 Z" copath="M0 0 L275.681 0 L275.681 132.347 L0 132.347 L0 0 Z" ImageRes="0" gXpos="778.777407964602" gYpos="1035.25840707965" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="832.5008" YPOS="951.219469026549" OwnPage="-1" ItemID="186627440" PTYPE="2" WIDTH="4.5" HEIGHT="9.98230088495575" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="White" PCOLOR2="White" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" path="M0 0 L4.5 0 L4.5 9.9823 L0 9.9823 L0 0 Z" copath="M0 0 L4.5 0 L4.5 9.9823 L0 9.9823 L0 0 Z" gXpos="832.5008" gYpos="951.219469026549" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="424.585840707965" YPOS="953.176" OwnPage="1" ItemID="186624608" PTYPE="4" WIDTH="274.175221238938" HEIGHT="211.047008849558" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L274.175 0 L274.175 211.047 L0 211.047 L0 0 Z" copath="M0 0 L274.175 0 L274.175 211.047 L0 211.047 L0 0 Z" gXpos="424.585840707965" gYpos="953.17599999999" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="Chris Van Hollen"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="   "/>
+                <ITEXT FONT="Bell MT Bold" CH=" Sen. Patty Rivera (D-BA)"/>
+                <ITEXT CH=" was first elected as a Bewark Senator in an incredibly narrow 1956 election; just 200 votes for her, reported six days late, gave her the win. She has been a consistent voice for the Democratic establishment over her tenure. Her thoughts: “I’ve known little Chucky since he was barely three apples tall. He’ll run things well, I’m sure. He has my vote.”"/>
+                <para/>
+                <ITEXT FONT="Bell MT Bold" CH="    Sen-Elect. Fabian French (PS-PL)"/>
+                <ITEXT CH=" just won his election two weeks ago, after running on a campaign of ending wars and corruption. In a social media post, he said: “The TERRIBLE two-party system strikes again! Do NOT vote for Chuck ‘Chuckles’ Schumer or Chris ‘Vandal’ von Hollen!” I will be voting third party, as should EVERYONE! Thank you for your attention to this matter.”"/>
+                <para/>
+                <ITEXT FONT="Bell MT Bold" CH="    Sen. Armando Vaughn (D-TR)"/>
+                <ITEXT CH=" has been in the Senate of Tryptophan for ten years, after defeating the long-tenured Lorraine Winters in the primary. He said to a journalist: “On my first day in the Capitol, I got locked out, and Schumer absolutely refused to hold the door for me. Oh he saw me alright. We made eye contact. And he kept on walking. Van Hollen can count on my vote.”"/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="113.258823893805" YPOS="400.2016" OwnPage="0" ItemID="186630272" PTYPE="4" WIDTH="271.590733628319" HEIGHT="42.9877805309735" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L271.591 0 L271.591 42.9878 L0 42.9878 L0 0 Z" copath="M0 0 L271.593 0 L271.593 42.9878 L0 42.9878 L0 0 Z" gXpos="113.258823893805" gYpos="400.2016" gWidth="290.941353537283" gHeight="80.0920838698184" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESP="28" FONT="Special Elite Regular" FONTSIZE="33" SCALEH="88" KERN="-9"/>
+                <ITEXT CH="A Case of Iron City"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="394.742009734513" YPOS="568.4016" OwnPage="0" ItemID="186618944" PTYPE="4" WIDTH="305.41592920354" HEIGHT="230.315214159292" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="7.2" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L305.416 0 L305.416 230.315 L0 230.315 L0 0 Z" copath="M0 0 L305.416 0 L305.416 230.315 L0 230.315 L0 0 Z" gXpos="394.742009734513" gYpos="568.401599999987" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" LINESP="10" FONT="Bell MT Regular" FONTSIZE="9" KERN="0" LANGUAGE="en_US"/>
+                <ITEXT FONT="Bell MT Bold" FONTSIZE="9" CH="joehill's shoes"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <ITEXT FONT="Bell MT Italic" FONTSIZE="9" KERN="0" CH="Doctorate in Temples and Subways Studies "/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="10"/>
+                <para/>
+                <ITEXT CH="    The purpose of this article is to acquaint all with the elements of iratus avis (Angry, Bird) that holds evidently true of all specimens. More than 20 main-line titles and over 50 spin-offs stand in testament to the truthfulness of these examinations. "/>
+                <para/>
+                <ITEXT CH="    Take the most well-known specimen of the iratus avis. Known to the locals of “Bird Island” as “Red”, it lacks any distinguishing features in its spherical skull, common to all in its genus. However, it serves as a good study of how such beasts with no visible wings have mastered flight: its cranium is full of gas lighter than air. One imagines the long-gone Dodos of Africa envious. "/>
+                <para/>
+                <ITEXT CH="    The peculiar triangular form of the bird known as “Chuck” has puzzled man since Aristotle. With the advancements of 19th century science, we are in no confusion that such a shape of the bird’s skeletal structure could only mean it sacrificed speed for a shape that proved hostile when bitten down by a would-be predator. "/>
+                <para/>
+                <ITEXT CH="    Finally, the savages have benightedly dubbed a noble bird &quot;Bomb&quot;. Although bearing a passing reminiscence, further scientific inquiry reveals dimples upon its lower temple proves such “explosive” characteristics would be utterly foreign to it, on account of the same dimples found in races of homo-sapiens which demonstrate the utmost coolness: the Caucasians. "/>
+                <para/>
+                <ITEXT CH="    One expects such dimwitted, superstitious notions from those who paint the pigs, who merely are trying to find an honest source of subsistence in the food chain, the “bad guys” of their fictitious narrative."/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+    </DOCUMENT>
+</SCRIBUSUTF8NEW>
